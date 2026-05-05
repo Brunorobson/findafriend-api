@@ -1,0 +1,22 @@
+name: Run Unit Tests
+
+on: [push]
+
+jobs:
+    run-unit-tests:
+        name: Run Unit Tests
+        runs-on: ubuntu-latest
+        env:
+            JWT_SECRET: super-secret-key
+            DATABASE_URL: postgresql://postgres:postgres@localhost:5432/apisolid?schema=public
+        steps:
+            - uses: actions/checkout@v4
+            - uses: actions/setup-node@v4
+              with:
+                  node-version: 20
+                  cache: 'npm'
+            - run: npm ci
+            - run: npx prisma generate
+            - run: npm run test
+
+            

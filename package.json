@@ -1,0 +1,39 @@
+{
+  "name": "03-api-solid",
+  "version": "1.0.0",
+  "description": "Servidor base Fastify para desenvolvimento novo",
+  "main": "index.js",
+  "scripts": {
+    "start:dev": "tsx watch src/server.ts",
+    "build": "tsup src --out-dir build",
+    "start": "node build/server.js",
+    "test": "echo \"No tests configured yet\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Brunorobson/03-api-solid.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Brunorobson/03-api-solid/issues"
+  },
+  "homepage": "https://github.com/Brunorobson/03-api-solid#readme",
+  "devDependencies": {
+    "@rocketseat/eslint-config": "3.0.12",
+    "@types/node": "^25.5.0",
+    "eslint": "8.57.1",
+    "tsup": "^8.5.1",
+    "tsx": "4.21.0",
+    "typescript": "^5.9.3",
+    "vite": "8.0.5",
+    "vite-tsconfig-paths": "6.1.1"
+  },
+  "dependencies": {
+    "dotenv": "17.3.1",
+    "fastify": "^5.8.2",
+    "zod": "4.3.6"
+  }
+}
